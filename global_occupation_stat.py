@@ -1,4 +1,8 @@
 # %%
+"""
+Data source: ILOSTAT employment by sex, age, and occupation (thousands)
+URL: https://rshiny.ilo.org/dataexplorer56/?lang=en&segment=indicator&id=EMP_TEMP_SEX_AGE_OCU_NB_A
+"""
 
 import pandas as pd
 
